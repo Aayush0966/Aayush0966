@@ -14,12 +14,14 @@
   ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+   ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
   ### Frameworks & Libraries
   ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+    ![React-Native](https://img.shields.io/badge/-React%20native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+    
   ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
   ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-  ![Flutter](https://img.shields.io/badge/-Flutter-3178C6?style=for-the-badge&logo=flutter&logoColor=white)
   ![vite.js](https://img.shields.io/badge/-vite-000000?style=for-the-badge&logo=vite&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)  
 ![Tailwind](https://img.shields.io/badge/-Tailwind-764ABC?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -31,7 +33,8 @@
   ### Tools & Technologies
   ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
   ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
+  ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+  ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -51,8 +54,8 @@
   <a href="https://github.com/Aayush0966/choice-hub">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=aayush0966&repo=choice-hub&theme=gotham" alt="Poll App">
   </a>
-  <a href="https://github.com/Aayush0966/React-Product-Page">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aayush0966&repo=React-Product-Page&theme=gotham" alt="React-Product-Page">
+  <a href="https://github.com/Aayush0966/book-your-seat">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aayush0966&repo=book-your-seat&theme=gotham" alt="React-Product-Page">
   </a>
 </div>
 
