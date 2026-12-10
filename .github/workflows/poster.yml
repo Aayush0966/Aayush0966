@@ -15,6 +15,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  # The pet workflow also pushes to main. Serialize the two bots so one
+  # can't land a commit while the other is mid-push -- that race made the
+  # poster push fail twice (pet committed while poster was pushing).
+  # cancel-in-progress: false means the second run queues, it is not dropped.
+  group: profile-bot-push
+  cancel-in-progress: false
+
 jobs:
   update-poster:
     # Never run for the bots' own commits.
