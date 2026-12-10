@@ -2,12 +2,12 @@
 """Build the profile poster's per-section SVGs (03 Poster).
 
 The poster is split into one SVG per section so a section can be updated
-without redrawing everything, and the ship log lives as real Markdown in
-README.md instead of inside an image:
+without redrawing everything:
 
     poster/hero.svg       static: eyebrow, headline, intro, mountains, band
     poster/spotlight.svg  spotlight + Pip mascot (live: level / XP / streak)
     poster/now.svg        static: Now strip
+    poster/shiplog.svg    ship log (entries in SHIP_LOG below, newest first)
     poster/streak.svg     streak + trophies (live: streak / repos / XP)
     poster/footer.svg     billing footer (live: level / streak)
 
@@ -197,6 +197,46 @@ def spotlight_svg(state):
 """
 
 
+# Ship log entries, newest first. Add new entries at the top.
+# (The ship log used to be real Markdown in README.md, but plain text on the
+# page background looked odd between the dark poster panels, so it is a
+# poster section again -- one SVG, same look as the rest.)
+SHIP_LOG = [
+    ("10 DEC 2026", "Pip goes live on the profile",
+     "Repo pet v1 \u2014 auto-fed by commits via GitHub Actions, every 6 hours.",
+     "SHIPPED"),
+    ("09 DEC 2026", "Wave 1.0.3 \u2014 vc22",
+     "Camera framing &amp; review fixes. Published to GitHub release + OTA manifest.",
+     "RELEASE"),
+    ("09 DEC 2026", "muse-client v0.1.0",
+     "First public release \u2014 prebuilt binary + AUR package prepared.",
+     "RELEASE"),
+]
+
+
+def shiplog_svg():
+    row_g = []
+    for i, (date, title, desc, tag) in enumerate(SHIP_LOG):
+        ty = 90 + i * 75
+        dy = ty + 27
+        row_g.append(f'''<text x="80" y="{ty}" font-family="{MONO}" font-size="15" fill="{AMBER}">{date}</text>
+    <text x="210" y="{ty}" font-family="{SANS}" font-size="20" font-weight="700" fill="{CREAM}">{title}</text>
+    <text x="210" y="{dy}" font-family="{SANS}" font-size="16" fill="{MUTED}">{desc}</text>
+    <rect x="1005" y="{ty - 22}" width="115" height="30" fill="none" stroke="{AMBER}" stroke-width="1.5"/>
+    <text x="1062" y="{ty - 1}" text-anchor="middle" font-family="{MONO}" font-size="13" letter-spacing="1" fill="{AMBER}">{tag}</text>''')
+        if i < 2:
+            row_g.append(f'<line x1="80" y1="{ty + 45}" x2="1120" y2="{ty + 45}" stroke="{LINE}" stroke-width="1"/>')
+    rows_g = "\n    ".join(row_g)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="295" viewBox="0 0 1200 295">
+  <rect width="1200" height="295" fill="{BG}"/>
+  <line x1="80" y1="0" x2="1120" y2="0" stroke="{LINE}" stroke-width="1"/>
+  <text x="80" y="40" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{AMBER}">SHIP LOG</text>
+  <text x="1120" y="40" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{MUTED}">LATEST FIRST</text>
+  {rows_g}
+</svg>
+"""
+
+
 def now_svg():
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
   <rect width="1200" height="180" fill="{BG}"/>
@@ -333,6 +373,7 @@ def main():
         "hero.svg": hero_svg(),
         "spotlight.svg": spotlight_svg(state),
         "now.svg": now_svg(),
+        "shiplog.svg": shiplog_svg(),
         "streak.svg": streak_svg(state, repos),
         "footer.svg": footer_svg(state),
     }
