@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="542" viewBox="0 0 1200 542">
+  <rect width="1200" height="542" fill="#15211c"/>
+  <g fill="#F5EFE0" opacity="0.6">
+    <circle cx="90" cy="45" r="2.5"/><circle cx="220" cy="90" r="2"/><circle cx="350" cy="40" r="2.5"/>
+    <circle cx="480" cy="70" r="2"/><circle cx="640" cy="35" r="2.5"/><circle cx="760" cy="80" r="2"/>
+    <circle cx="1100" cy="50" r="2.5"/><circle cx="1150" cy="190" r="2"/><circle cx="560" cy="130" r="2"/>
+  </g>
+  <g stroke="#F5EFE0" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M820 105 q7 -7 14 0 q7 -7 14 0"/>
+    <path d="M870 82 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+  <text x="80" y="72" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="17" letter-spacing="5" fill="#F2A541">ITAHARI · NEPAL · 26.66° N, 87.27° E</text>
+  <text x="80" y="192" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="1" fill="#F5EFE0">BUILT IN</text>
+  <text x="80" y="302" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="1" fill="#F5EFE0">THE <tspan fill="#E8401F">FOOTHILLS.</tspan></text>
+  <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="21" fill="#EDE8D8">
+    <text x="80" y="342">Aayush “Lowkey” Budhathoki — Creative Developer &amp; Backend Engineer.</text>
+    <text x="80" y="370">Freelance since September 2024, open to remote work. I design and build</text>
+    <text x="80" y="398">web and mobile products end to end, from a desk with the hills in front of it.</text>
+  </g>
+  <ellipse cx="950" cy="415" rx="68" ry="55" fill="#F2A541"/>
+  <polygon points="0,500 0,462 140,432 280,462 420,412 560,458 700,405 840,458 980,425 1120,458 1200,442 1200,500" fill="#1E3329"/>
+  <polygon points="0,500 0,478 180,448 360,480 540,452 720,482 900,452 1080,480 1200,465 1200,500" fill="#122019"/>
+  <g fill="#F5F1E6">
+    <polygon points="406,424 420,410 434,424 427,418 420,426 413,418"/>
+    <polygon points="686,417 700,403 714,417 707,411 700,419 693,411"/>
+  </g>
+  <rect x="0" y="500" width="1200" height="42" fill="#C1272D"/>
+  <text x="80" y="530" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="2" fill="#F5EFE0">REACT — NEXT.JS — TYPESCRIPT</text>
+  <text x="600" y="530" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="2" fill="#F5EFE0">NODE — POSTGRESQL — PRISMA</text>
+  <text x="1120" y="530" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="2" fill="#F5EFE0">REACT NATIVE — EXPO</text>
+</svg>
