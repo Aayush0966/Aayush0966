@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#1F2A44"/>
+  <!-- stars -->
+  <g fill="#F5EFE0" opacity="0.7">
+    <circle cx="90" cy="60" r="2.5"/><circle cx="210" cy="110" r="2"/><circle cx="330" cy="55" r="2.5"/>
+    <circle cx="470" cy="90" r="2"/><circle cx="620" cy="50" r="2.5"/><circle cx="760" cy="100" r="2"/>
+    <circle cx="1080" cy="70" r="2.5"/><circle cx="1150" cy="180" r="2"/><circle cx="540" cy="150" r="2"/>
+  </g>
+  <!-- sun -->
+  <circle cx="930" cy="150" r="64" fill="#F2A541"/>
+  <circle cx="930" cy="150" r="78" fill="none" stroke="#F2A541" stroke-width="2" opacity="0.4"/>
+  <!-- birds -->
+  <g stroke="#F5EFE0" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M800 130 q7 -7 14 0 q7 -7 14 0"/>
+    <path d="M850 105 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+  <!-- far mountains -->
+  <polygon points="0,600 0,430 120,335 260,435 380,355 520,445 640,345 780,435 900,365 1020,445 1120,385 1200,435 1200,600" fill="#3B4370"/>
+  <!-- mid mountains -->
+  <polygon points="0,600 0,475 150,385 300,475 430,395 580,485 720,385 880,485 1010,405 1200,485 1200,600" fill="#2A3358"/>
+  <!-- near mountains -->
+  <polygon points="0,600 0,525 180,435 340,525 520,445 700,535 860,455 1040,545 1200,475 1200,600" fill="#161D33"/>
+  <!-- snow caps -->
+  <g fill="#F5F1E6">
+    <polygon points="155,458 180,435 205,458 193,450 180,460 167,450"/>
+    <polygon points="495,468 520,445 545,468 533,460 520,470 507,460"/>
+    <polygon points="835,478 860,455 885,478 873,470 860,480 847,470"/>
+  </g>
+  <!-- name -->
+  <text x="80" y="215" font-family="Arial, Helvetica, sans-serif" font-size="118" font-weight="800" letter-spacing="6" fill="#F5EFE0">AAYUSH</text>
+  <text x="84" y="272" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="16" fill="#F2A541">BUDHATHOKI</text>
+  <rect x="84" y="296" width="420" height="3" fill="#F5EFE0" opacity="0.55"/>
+  <text x="84" y="336" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="4" fill="#F5EFE0">CREATIVE DEVELOPER &amp; BACKEND ENGINEER</text>
+  <text x="84" y="368" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="6" fill="#9AA7C7">ITAHARI · NEPAL · 26.66°N 87.27°E</text>
+  <!-- billing strip -->
+  <text x="84" y="572" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3" fill="#F5EFE0" opacity="0.75">LOWKEYBUILDS.DEV · AAYUSHBUDHATHOKI.COM.NP · GITHUB.COM/AAYUSH0966</text>
+</svg>
