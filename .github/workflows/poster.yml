@@ -22,6 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: the commit step rebases onto main first, so a
+          # concurrent bot commit (the pet workflow) can't make our push fail.
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,4 +39,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add poster/*.svg
           git diff --cached --quiet || git commit -m "Update poster sections"
+          # The pet workflow may have pushed in the meantime; rebase onto
+          # main (we only touch poster/*.svg, so this is always clean).
+          git pull --rebase
           git push
