@@ -2,6 +2,10 @@
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" alt="Snake animation" />
 </div>
 
+<div align="center">
+  <img src="pet.svg" alt="Pip, my repo pet" />
+</div>
+
 <h1 align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> 
   Hey there, I'm Aayush!
