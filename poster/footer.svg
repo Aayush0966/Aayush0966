@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="115" viewBox="0 0 1200 115">
   <rect width="1200" height="115" fill="#15211c"/>
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
-  <text x="173.1" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0">A LOWKEY PRODUCTION · STARRING </text>
-    <text x="442.8" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#F2A541">BLISSFUL HIMALAYAS</text>
-    <text x="599.4" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0"> · WITH </text>
-    <text x="669.0" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#F2A541">PIP THE REPO PET</text>
-    <text x="808.2" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0"> · LEVEL 9 · 27-DAY STREAK</text>
+  <text x="168.8" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0">A LOWKEY PRODUCTION · STARRING </text>
+    <text x="438.4" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#F2A541">BLISSFUL HIMALAYAS</text>
+    <text x="595.0" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0"> · WITH </text>
+    <text x="664.6" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#F2A541">PIP THE REPO PET</text>
+    <text x="803.8" y="37" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0"> · LEVEL 10 · 27-DAY STREAK</text>
   <text x="600" y="65" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0">LIVE AT BLISSFULHIMALAYAS.COM · EVERYTHING ELSE AT LOWKEYBUILDS.DEV · PORTFOLIO AT AAYUSHBUDHATHOKI.COM.NP</text>
   <text x="600" y="93" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" fill="#9AB0A0">OPEN TO REMOTE WORK WORLDWIDE · MADE IN ITAHARI, NEPAL</text>
 </svg>
