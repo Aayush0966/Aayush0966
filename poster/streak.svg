@@ -3,7 +3,7 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="40" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="4" fill="#F2A541">STREAK</text>
   <text x="560" y="40" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="2" fill="#9AB0A0">LIVE</text>
-  <text x="80" y="95" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#F5EFE0">26-day <tspan fill="#E8401F">streak</tspan></text>
+  <text x="80" y="95" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#F5EFE0">27-day <tspan fill="#E8401F">streak</tspan></text>
   <g>
     <rect x="80" y="115" width="14" height="14" fill="#F2A541"/>
     <rect x="98" y="115" width="14" height="14" fill="#F2A541"/>
@@ -28,7 +28,7 @@
     <rect x="440" y="115" width="14" height="14" fill="#E8401F"/>
   </g>
   <g font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#9AB0A0">
-    <text x="80" y="155">21 squares, 26 days of showing up.</text>
+    <text x="80" y="155">21 squares, 27 days of showing up.</text>
     <text x="80" y="177">Today's square is red — it's still in progress.</text>
   </g>
   <line x1="600" y1="20" x2="600" y2="212" stroke="#2C4638" stroke-width="1"/>
@@ -39,13 +39,13 @@
     <text x="656" y="108" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">PUBLIC REPOS</text>
     <text x="656" y="123" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">PROLIFIC BUILDER</text>
     <rect x="886" y="58" width="232" height="70" fill="none" stroke="#2C4638" stroke-width="1.5"/>
-    <text x="902" y="88" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F5EFE0">26d</text>
+    <text x="902" y="88" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F5EFE0">27d</text>
     <text x="902" y="108" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">STREAK</text>
     <text x="902" y="123" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">CONSISTENCY</text>
     <rect x="640" y="142" width="232" height="70" fill="none" stroke="#2C4638" stroke-width="1.5"/>
     <text x="656" y="172" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F5EFE0">L9</text>
     <text x="656" y="192" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">PIP KEEPER</text>
-    <text x="656" y="207" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">878 XP · HAPPY</text>
+    <text x="656" y="207" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">893 XP · HAPPY</text>
     <rect x="886" y="142" width="232" height="70" fill="none" stroke="#2C4638" stroke-width="1.5"/>
     <text x="902" y="172" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F5EFE0">2024→</text>
     <text x="902" y="192" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="1" fill="#9AB0A0">FREELANCE</text>
