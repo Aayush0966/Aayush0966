@@ -4,34 +4,49 @@
 The poster is split into one SVG per section so a section can be updated
 without redrawing everything:
 
-    poster/hero.svg       static: eyebrow, headline, intro, mountains, band
-    poster/spotlight.svg  spotlight + Pip mascot (live: level / XP / streak)
-    poster/now.svg        static: Now strip
-    poster/shiplog.svg    ship log (entries in SHIP_LOG below, newest first)
-    poster/streak.svg     streak + trophies (live: streak / repos / XP)
-    poster/footer.svg     billing footer (live: level / streak)
+    poster/hero.svg         static: eyebrow, headline, intro, mountains, band
+    poster/spotlight.svg    spotlight + Pip mascot (live: level / XP / streak)
+    poster/now.svg          live: the two most recently active projects
+    poster/projects.svg     static: heading for the project cards
+    poster/project-N.svg    live: one card per project, each its own link
+    poster/shiplog.svg      live: latest release or merged work per project
+    poster/streak.svg       live: streak / repos / releases / XP
+    poster/footer.svg       billing footer (live: level / streak)
+
+It also rewrites the block between the poster markers in README.md, so card
+links and image descriptions always match what the images show.
 
 A GitHub Action runs this every 6 hours and on push (see
-.github/workflows/poster.yml). It fetches live numbers with the same
-helpers pet.py uses, so the poster never goes stale. On any fetch failure
-it exits quietly without writing -- the old SVGs stay up.
+.github/workflows/poster.yml). Activity numbers come from pet.py's helpers and
+project data from projects.py -- to hide a repo, rename one or add a milestone,
+edit the settings at the top of projects.py. On any fetch failure nothing is
+written: the old poster stays up and the run shows a warning.
 
 Usage:
-    python3 poster/build.py                        # live fetch, write poster/
-    python3 poster/build.py --mock 780 21 0 46    # test: 780 XP, 21-day
-                                                   # streak, active today,
-                                                   # 46 public repos
+    python3 poster/build.py             # live fetch, write poster/ + README.md
+    python3 poster/build.py --strict    # same, but exit 1 if the fetch fails
+    python3 poster/build.py --mock 780 21 0 46 12
+                                        # test: 780 XP, 21-day streak, active
+                                        # today, 46 public repos, 12 releases.
+                                        # Leaves the project sections alone.
 """
 
 import argparse
 import os
 import sys
+from html import escape
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import pet  # noqa: E402  (repo-root pet.py: activity fetch + Pip art)
+import projects as live  # noqa: E402  (poster/projects.py: project data)
 
 USERNAME = "Aayush0966"
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
+README = os.path.join(OUT_DIR, "..", "README.md")
+README_START, README_END = "<!-- poster:start -->", "<!-- poster:end -->"
+
+CARD_COUNT = 6  # keep it even: cards sit two to a row
+LOG_ROWS = 5
 
 # ---------------------------------------------------------------- palette
 BG = "#15211c"
@@ -70,9 +85,56 @@ def centered_segments(segments, y, size, ls, cx=600):
     for (t, fill), w in zip(segments, widths):
         parts.append(
             f'<text x="{x:.1f}" y="{y}" font-family="{MONO}" font-size="{size}" '
-            f'letter-spacing="{ls}" fill="{fill}">{t}</text>')
+            f'letter-spacing="{ls}" fill="{fill}" xml:space="preserve">{t}</text>')
         x += w + ls
     return "\n    ".join(parts)
+
+
+# Liberation Sans / Arial advance widths for ASCII 32-126, in 1/1000 em. SVG
+# text doesn't wrap itself, so live text is measured and broken here.
+_WIDTHS = [
+    278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278,
+    278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584,
+    584, 556, 1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556,
+    833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278,
+    278, 278, 469, 556, 333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222,
+    500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500,
+    500, 334, 260, 334, 584]
+
+
+def text_width(text, size, bold=False):
+    units = sum(_WIDTHS[ord(c) - 32] if " " <= c <= "~" else 1000 for c in text)
+    return units * size / 1000 * (1.08 if bold else 1)
+
+
+def fit_lines(text, size, width, lines, bold=False):
+    """Wrap text to at most `lines` lines, ending in an ellipsis if it is cut."""
+    out, words = [], text.split()
+    while words and len(out) < lines:
+        n = 1
+        while n < len(words) and \
+                text_width(" ".join(words[:n + 1]), size, bold) <= width:
+            n += 1
+        out.append(" ".join(words[:n]))
+        words = words[n:]
+    for i, line in enumerate(out):
+        cut_off = words and i == len(out) - 1
+        if not cut_off and text_width(line, size, bold) <= width:
+            continue
+        while line and text_width(line + "\u2026", size, bold) > width:
+            head, _, _ = line.rpartition(" ")
+            line = head or line[:-1]
+        out[i] = line.rstrip(" ,;:\u2014-") + "\u2026"
+    return out
+
+
+def text_lines(lines, x, y, step):
+    return "\n    ".join(f'<text x="{x}" y="{y + i * step}">{escape(line)}</text>'
+                         for i, line in enumerate(lines))
+
+
+def short_date(when, year=True):
+    return when.astimezone(live.NPT).strftime("%d %b %Y" if year else "%d %b").upper()
 
 
 # ---------------------------------------------------------------- Pip art
@@ -83,31 +145,27 @@ def pip_cells(state, cx, cy, scale=1.4):
     palette = dict(pet.PALETTE)
     if state["stage"] == "evolved":
         palette.update(pet.EVOLVED_OVERRIDE)
-    cells = []  # (x, y, fill) in pet.svg coords
+    cells = []  # (x, y, cell size, fill) in pet.svg coords
     for row, line in enumerate(pet.BODIES[state["stage"]]):
         for col, ch in enumerate(line):
             if ch != "." and ch in palette:
-                cells.append((16 + col * 10, 40 + row * 10, palette[ch]))
+                cells.append((16 + col * 10, 40 + row * 10, 10, palette[ch]))
     face_cell, face_y = pet.FACE_STYLE[state["stage"]]
     face_x = 106 - 6 * face_cell
     for row, line in enumerate(pet.FACES[state["mood"]]):
         for col, ch in enumerate(line):
             if ch != "." and ch in palette:
                 cells.append((face_x + col * face_cell, face_y + row * face_cell,
-                              palette[ch]))
-    xs = [x for x, _, _ in cells]
-    ys = [y for _, y, _ in cells]
-    # Face cells are smaller than body cells; approximate each cell as 10px
-    # for the bounding box (the visual centre is what matters).
-    bx = (min(xs) + max(xs) + 10) / 2
-    by = (min(ys) + max(ys) + 10) / 2
+                              face_cell, palette[ch]))
+    bx = (min(x for x, _, _, _ in cells) + max(x + c for x, _, c, _ in cells)) / 2
+    by = (min(y for _, y, _, _ in cells) + max(y + c for _, y, c, _ in cells)) / 2
     rects = []
-    for x, y, fill in cells:
-        nx = cx + (x + 5 - bx) * scale
-        ny = cy + (y + 5 - by) * scale
+    for x, y, cell, fill in cells:
+        nx = cx + (x - bx) * scale
+        ny = cy + (y - by) * scale
         rects.append(
-            f'<rect x="{nx:.1f}" y="{ny:.1f}" width="{10 * scale:.1f}" '
-            f'height="{10 * scale:.1f}" fill="{fill}"/>')
+            f'<rect x="{nx:.1f}" y="{ny:.1f}" width="{cell * scale:.1f}" '
+            f'height="{cell * scale:.1f}" fill="{fill}"/>')
     return "\n    ".join(rects)
 
 
@@ -154,7 +212,7 @@ def hero_svg():
 def spotlight_svg(state):
     q1, q2 = quote_lines(state["streak"])
     bar_w = int(280 * state["xp_in_level"] / 100)
-    pip = pip_cells(state, 940, 145)
+    pip = pip_cells(state, 940, 152)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="395" viewBox="0 0 1200 395">
   <rect width="1200" height="395" fill="{BG}"/>
   <line x1="730" y1="25" x2="730" y2="395" stroke="{LINE}" stroke-width="1"/>
@@ -182,7 +240,7 @@ def spotlight_svg(state):
   <text x="760" y="45" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{AMBER}">MASCOT</text>
   <text x="1120" y="45" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{MUTED}">OFFICIAL</text>
   <ellipse cx="940" cy="247" rx="85" ry="9" fill="#000000" opacity="0.25"/>
-  <g>
+  <g shape-rendering="crispEdges">
     {pip}
   </g>
   <text x="940" y="285" text-anchor="middle" font-family="{SANS}" font-size="28" font-weight="800" fill="{CREAM}">PIP \u2014 LEVEL {state["level"]}</text>
@@ -197,38 +255,26 @@ def spotlight_svg(state):
 """
 
 
-# Ship log entries, newest first. Add new entries at the top.
-# (The ship log used to be real Markdown in README.md, but plain text on the
+# The ship log used to be real Markdown in README.md, but plain text on the
 # page background looked odd between the dark poster panels, so it is a
-# poster section again -- one SVG, same look as the rest.)
-SHIP_LOG = [
-    ("10 DEC 2026", "Pip goes live on the profile",
-     "Repo pet v1 \u2014 auto-fed by commits via GitHub Actions, every 6 hours.",
-     "SHIPPED"),
-    ("09 DEC 2026", "Wave 1.0.3 \u2014 vc22",
-     "Camera framing &amp; review fixes. Published to GitHub release + OTA manifest.",
-     "RELEASE"),
-    ("09 DEC 2026", "muse-client v0.1.0",
-     "First public release \u2014 prebuilt binary + AUR package prepared.",
-     "RELEASE"),
-]
-
-
-def shiplog_svg():
+# poster section again -- one SVG, same look as the rest.
+def shiplog_svg(entries):
     row_g = []
-    for i, (date, title, desc, tag) in enumerate(SHIP_LOG):
+    for i, entry in enumerate(entries):
         ty = 90 + i * 75
-        dy = ty + 27
-        row_g.append(f'''<text x="80" y="{ty}" font-family="{MONO}" font-size="15" fill="{AMBER}">{date}</text>
-    <text x="210" y="{ty}" font-family="{SANS}" font-size="20" font-weight="700" fill="{CREAM}">{title}</text>
-    <text x="210" y="{dy}" font-family="{SANS}" font-size="16" fill="{MUTED}">{desc}</text>
+        title = fit_lines(entry.title, 20, 770, 1, bold=True)[0]
+        desc = (fit_lines(entry.text, 16, 770, 1) or [""])[0]
+        row_g.append(f'''<text x="80" y="{ty}" font-family="{MONO}" font-size="15" fill="{AMBER}">{short_date(entry.when)}</text>
+    <text x="210" y="{ty}" font-family="{SANS}" font-size="20" font-weight="700" fill="{CREAM}">{escape(title)}</text>
+    <text x="210" y="{ty + 27}" font-family="{SANS}" font-size="16" fill="{MUTED}">{escape(desc)}</text>
     <rect x="1005" y="{ty - 22}" width="115" height="30" fill="none" stroke="{AMBER}" stroke-width="1.5"/>
-    <text x="1062" y="{ty - 1}" text-anchor="middle" font-family="{MONO}" font-size="13" letter-spacing="1" fill="{AMBER}">{tag}</text>''')
-        if i < 2:
+    <text x="1062" y="{ty - 1}" text-anchor="middle" font-family="{MONO}" font-size="13" letter-spacing="1" fill="{AMBER}">{escape(entry.tag)}</text>''')
+        if i < len(entries) - 1:
             row_g.append(f'<line x1="80" y1="{ty + 45}" x2="1120" y2="{ty + 45}" stroke="{LINE}" stroke-width="1"/>')
     rows_g = "\n    ".join(row_g)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="295" viewBox="0 0 1200 295">
-  <rect width="1200" height="295" fill="{BG}"/>
+    height = 70 + 75 * len(entries)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}">
+  <rect width="1200" height="{height}" fill="{BG}"/>
   <line x1="80" y1="0" x2="1120" y2="0" stroke="{LINE}" stroke-width="1"/>
   <text x="80" y="40" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{AMBER}">SHIP LOG</text>
   <text x="1120" y="40" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{MUTED}">LATEST FIRST</text>
@@ -237,29 +283,75 @@ def shiplog_svg():
 """
 
 
-def now_svg():
+def now_title(project):
+    return f"{project.name} \u2014 v{project.version}" if project.version else project.name
+
+
+def now_svg(active):
+    columns = [(now_title(p), p.working_on) for p in active]
+    columns.append(("Open for work", "Freelance & remote \u2014 taking on the next "
+                                     "web or mobile build."))
+    titles, bodies = [], []
+    for i, (title, body) in enumerate(columns):
+        x = 80 + i * 360
+        titles.append(text_lines(fit_lines(title, 20, 320, 1, bold=True), x, 97, 0))
+        bodies.append(text_lines(fit_lines(body, 16, 320, 2), x, 125, 24))
+    titles_g = "\n    ".join(titles)
+    bodies_g = "\n    ".join(bodies)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
   <rect width="1200" height="180" fill="{BG}"/>
   <line x1="80" y1="0" x2="1120" y2="0" stroke="{LINE}" stroke-width="1"/>
   <text x="80" y="60" font-family="{SANS}" font-size="46" font-weight="800" fill="{CREAM}">NOW <tspan fill="{RED}">/</tspan></text>
   <g font-family="{SANS}" font-size="20" font-weight="700" fill="{CREAM}">
-    <text x="80" y="97">Wave \u2014 camera fixes</text>
-    <text x="440" y="97">muse-client \u2014 v0.1.0 out</text>
-    <text x="800" y="97">Open for work</text>
+    {titles_g}
   </g>
   <g font-family="{SANS}" font-size="16" fill="{BODY}">
-    <text x="80" y="125">Polishing the in-chat camera and video</text>
-    <text x="80" y="149">flow for the next build.</text>
-    <text x="440" y="125">Tidying the public release and the AUR</text>
-    <text x="440" y="149">package.</text>
-    <text x="800" y="125">Freelance &amp; remote \u2014 taking on the next</text>
-    <text x="800" y="149">web or mobile build.</text>
+    {bodies_g}
   </g>
 </svg>
 """
 
 
-def streak_svg(state, repos):
+def projects_heading_svg():
+    # Not shorter than this: on a phone it would drop below the page's line
+    # height and leave a gap between the panels.
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <rect width="1200" height="90" fill="{BG}"/>
+  <line x1="80" y1="0" x2="1120" y2="0" stroke="{LINE}" stroke-width="1"/>
+  <text x="80" y="50" font-family="{MONO}" font-size="16" letter-spacing="4" fill="{AMBER}">PROJECTS</text>
+  <text x="1120" y="50" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{MUTED}">RECENTLY ACTIVE</text>
+</svg>
+"""
+
+
+def link_label(project):
+    return project.link.split("://", 1)[1].removeprefix("www.").rstrip("/")
+
+
+def project_svg(project, right):
+    """One half-width card. The left and right cards are inset differently so
+    a pair lines up with the full-width panels above and below."""
+    x = 10 if right else 80
+    name = fit_lines(project.name, 22, 330, 1, bold=True)[0]
+    desc = text_lines(fit_lines(project.description, 16, 470, 2), x + 20, 64, 22)
+    label = link_label(project)
+    if len(label) > 44:
+        label = label[:43] + "\u2026"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150">
+  <rect width="600" height="150" fill="{BG}"/>
+  <rect x="{x}" y="1" width="510" height="130" fill="none" stroke="{LINE}" stroke-width="1.5"/>
+  <text x="{x + 20}" y="36" font-family="{SANS}" font-size="22" font-weight="700" fill="{CREAM}">{escape(name)}</text>
+  <text x="{x + 490}" y="34" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">{escape(project.language.upper())}</text>
+  <g font-family="{SANS}" font-size="16" fill="{BODY}">
+    {desc}
+  </g>
+  <text x="{x + 20}" y="115" font-family="{MONO}" font-size="13" fill="{AMBER}">{escape(label)} \u2192</text>
+  <text x="{x + 490}" y="115" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">{short_date(project.active, year=False)}</text>
+</svg>
+"""
+
+
+def streak_svg(state, repos, releases):
     streak = state["streak"]
     n = min(streak, 21)
     squares = []
@@ -277,8 +369,8 @@ def streak_svg(state, repos):
         cap1 = "No squares yet \u2014 commit today to start."
         cap2 = "Pip is waiting for his first square."
     cards = [
-        (str(repos), "PUBLIC REPOS", "PROLIFIC BUILDER"),
-        (f"{streak}d" if streak > 0 else "\u2014", "STREAK", "CONSISTENCY"),
+        (str(repos), "PUBLIC REPOS", "ON GITHUB"),
+        (str(releases), "RELEASES", "LAST 30 DAYS"),
         (f"L{state['level']}", "PIP KEEPER",
          f"{state['total_commits']} XP \u00b7 {state['mood'].upper()}"),
         ("2024\u2192", "FREELANCE", "SINCE SEP 2024"),
@@ -342,16 +434,80 @@ def fetch_state(token):
     return pet.compute_state(total, active_days)
 
 
+# ---------------------------------------------------------------- README
+def readme_block(state, repos, releases, projects, cards, log):
+    """The poster's HTML. Two half-width cards only stay on one row if there
+    is no whitespace between them, and align="top" closes the gaps between
+    panels."""
+    def img(name, alt, width="100%"):
+        return (f'<img align="top" src="poster/{name}" '
+                f'alt="{escape(alt, quote=True)}" width="{width}"/>')
+
+    active = "; ".join(f"{now_title(p)}: {p.working_on}" for p in projects)
+    shipped = "; ".join(f"{e.title} ({short_date(e.when)})" for e in log)
+    rows = [
+        img("hero.svg", "Aayush Budhathoki \u2014 Built in the Foothills. Creative "
+                        "Developer & Backend Engineer, Itahari, Nepal."),
+        '<a href="https://blissfulhimalayas.com">'
+        + img("spotlight.svg", "Spotlight: Blissful Himalayas \u2014 a travel platform for "
+                               "the Himalayas, live now. Mascot: Pip the repo pet, "
+                               f"Level {state['level']}.") + "</a>",
+        img("now.svg", f"Now: {active}; open for freelance and remote work."),
+        img("projects.svg", "Projects, most recently active first."),
+    ]
+    links = [f'<a href="{escape(p.link, quote=True)}">'
+             + img(f"project-{i}.svg", f"{p.name}: {p.description}", "50%") + "</a>"
+             for i, p in enumerate(cards, 1)]
+    rows += ["".join(links[i:i + 2]) for i in range(0, len(links), 2)]
+    rows += [
+        img("shiplog.svg", f"Ship log: {shipped}."),
+        img("streak.svg", f"{state['streak_label']}. {repos} public repos, {releases} "
+                          f"releases in the last 30 days, Pip keeper Level "
+                          f"{state['level']}, freelancing since 2024."),
+        img("footer.svg", "A Lowkey production \u2014 starring Blissful Himalayas, with "
+                          "Pip the repo pet."),
+    ]
+    return "\n".join([
+        README_START,
+        "<!-- Generated by poster/build.py: edits between these markers are overwritten. -->",
+        '<div align="center">', *rows, "</div>", README_END])
+
+
+def updated_readme(block):
+    with open(README, encoding="utf-8") as fh:
+        text = fh.read()
+    before, start, rest = text.partition(README_START)
+    _, end, after = rest.partition(README_END)
+    if not start or not end:
+        raise SystemExit(f"README.md needs {README_START} and {README_END} markers")
+    return before + block + after
+
+
 # ---------------------------------------------------------------- main
+def write_if_changed(path, content):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            old = fh.read()
+    except FileNotFoundError:
+        old = None
+    if old != content:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(content)
+    print(f"{os.path.basename(path)} {'unchanged' if old == content else 'updated'}")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Rebuild the poster section SVGs.")
-    parser.add_argument("--mock", nargs=4, type=int,
-                        metavar=("COMMITS", "STREAK", "DAYS_AGO", "REPOS"),
+    parser.add_argument("--mock", nargs=5, type=int,
+                        metavar=("COMMITS", "STREAK", "DAYS_AGO", "REPOS", "RELEASES"),
                         help="test render with fake numbers instead of the GitHub API")
+    parser.add_argument("--strict", action="store_true",
+                        help="exit 1 if live data can't be fetched")
     args = parser.parse_args()
 
+    projects = []
     if args.mock:
-        total, streak, days_ago, repos = args.mock
+        total, streak, days_ago, repos, releases = args.mock
         from datetime import date, timedelta
         today = date.today()
         active_days = {}
@@ -364,35 +520,39 @@ def main():
         try:
             state = fetch_state(token)
             repos = fetch_public_repos(token)
+            projects = live.fetch_projects(token)
+            if not projects:
+                raise RuntimeError("no public projects found")
         except Exception as exc:  # noqa: BLE001 -- keep old SVGs on failure
-            print(f"Could not fetch live data ({exc}); leaving poster SVGs as-is",
-                  file=sys.stderr)
-            return 0
+            # "::warning::" makes GitHub show this on the run's summary page.
+            print(f"::warning::Poster not updated, could not fetch live data ({exc})")
+            return 1 if args.strict else 0
+        releases = sum(p.releases_30d for p in projects)
 
     sections = {
         "hero.svg": hero_svg(),
         "spotlight.svg": spotlight_svg(state),
-        "now.svg": now_svg(),
-        "shiplog.svg": shiplog_svg(),
-        "streak.svg": streak_svg(state, repos),
+        "projects.svg": projects_heading_svg(),
+        "streak.svg": streak_svg(state, repos, releases),
         "footer.svg": footer_svg(state),
     }
+    if projects:
+        now = projects[:2]
+        cards = projects[:min(CARD_COUNT, len(projects) // 2 * 2)]
+        log = live.ship_log(projects, LOG_ROWS)
+        sections["now.svg"] = now_svg(now)
+        sections["shiplog.svg"] = shiplog_svg(log)
+        for i, project in enumerate(cards, 1):
+            sections[f"project-{i}.svg"] = project_svg(project, right=i % 2 == 0)
+        write_if_changed(README, updated_readme(
+            readme_block(state, repos, releases, now, cards, log)))
+        for entry in log:
+            print(f"  {short_date(entry.when)}  {entry.title}: {entry.text}")
     for name, svg in sections.items():
-        path = os.path.join(OUT_DIR, name)
-        try:
-            with open(path, encoding="utf-8") as fh:
-                old = fh.read()
-        except FileNotFoundError:
-            old = None
-        if old != svg:
-            with open(path, "w", encoding="utf-8") as fh:
-                fh.write(svg)
-            print(f"{name} updated")
-        else:
-            print(f"{name} unchanged")
+        write_if_changed(os.path.join(OUT_DIR, name), svg)
     print(f"poster built: Pip level {state['level']} ({state['stage']}), "
           f"{state['mood']}, {state['streak_label']}, {state['total_commits']} XP, "
-          f"{repos} public repos")
+          f"{repos} public repos, {releases} releases in 30 days")
     return 0
 
 

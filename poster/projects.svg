@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <rect width="1200" height="90" fill="#15211c"/>
+  <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
+  <text x="80" y="50" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="4" fill="#F2A541">PROJECTS</text>
+  <text x="1120" y="50" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="2" fill="#9AB0A0">RECENTLY ACTIVE</text>
+</svg>

@@ -1,23 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="295" viewBox="0 0 1200 295">
-  <rect width="1200" height="295" fill="#15211c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="445" viewBox="0 0 1200 445">
+  <rect width="1200" height="445" fill="#15211c"/>
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="40" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="4" fill="#F2A541">SHIP LOG</text>
   <text x="1120" y="40" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="2" fill="#9AB0A0">LATEST FIRST</text>
-  <text x="80" y="90" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">10 DEC 2026</text>
-    <text x="210" y="90" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Pip goes live on the profile</text>
-    <text x="210" y="117" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Repo pet v1 — auto-fed by commits via GitHub Actions, every 6 hours.</text>
+  <text x="80" y="90" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">24 DEC 2026</text>
+    <text x="210" y="90" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Muse Client v0.2.25</text>
+    <text x="210" y="117" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Bundle libopus so voice calls work in release builds</text>
     <rect x="1005" y="68" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="89" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">SHIPPED</text>
+    <text x="1062" y="89" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
     <line x1="80" y1="135" x2="1120" y2="135" stroke="#2C4638" stroke-width="1"/>
-    <text x="80" y="165" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">09 DEC 2026</text>
-    <text x="210" y="165" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Wave 1.0.3 — vc22</text>
-    <text x="210" y="192" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Camera framing &amp; review fixes. Published to GitHub release + OTA manifest.</text>
+    <text x="80" y="165" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">24 DEC 2026</text>
+    <text x="210" y="165" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Wave v1.0.8</text>
+    <text x="210" y="192" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Round inbox rows and fix sticker pinching and recording zoom gestures</text>
     <rect x="1005" y="143" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
     <text x="1062" y="164" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
     <line x1="80" y1="210" x2="1120" y2="210" stroke="#2C4638" stroke-width="1"/>
-    <text x="80" y="240" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">09 DEC 2026</text>
-    <text x="210" y="240" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">muse-client v0.1.0</text>
-    <text x="210" y="267" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">First public release — prebuilt binary + AUR package prepared.</text>
+    <text x="80" y="240" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">24 DEC 2026</text>
+    <text x="210" y="240" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">CafeOS</text>
+    <text x="210" y="267" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Add staff screens and payments, and rework guest ordering</text>
     <rect x="1005" y="218" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="239" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
+    <text x="1062" y="239" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
+    <line x1="80" y1="285" x2="1120" y2="285" stroke="#2C4638" stroke-width="1"/>
+    <text x="80" y="315" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">23 DEC 2026</text>
+    <text x="210" y="315" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Streetahari</text>
+    <text x="210" y="342" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Make the city look, sound and live more like Itahari</text>
+    <rect x="1005" y="293" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
+    <text x="1062" y="314" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
+    <line x1="80" y1="360" x2="1120" y2="360" stroke="#2C4638" stroke-width="1"/>
+    <text x="80" y="390" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">23 DEC 2026</text>
+    <text x="210" y="390" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Kharcha v0.1.16</text>
+    <text x="210" y="417" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Improve Khalti receipt imports, Activity payment routes and theme switching</text>
+    <rect x="1005" y="368" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
+    <text x="1062" y="389" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
 </svg>
