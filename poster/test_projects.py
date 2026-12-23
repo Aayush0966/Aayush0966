@@ -5,10 +5,12 @@ releases a week, wave keeps one rolling "latest" release and marks versions
 with commits, cafeos has no releases at all.
 """
 
+import io
 import os
 import sys
 import unittest
 import xml.dom.minidom
+from contextlib import redirect_stdout
 from datetime import datetime, timezone
 from unittest import mock
 
@@ -122,8 +124,10 @@ class Fetching(unittest.TestCase):
     def test_failed_fetch_writes_nothing(self):
         with mock.patch.object(build, "fetch_state", side_effect=OSError("down")), \
                 mock.patch.object(build, "write_if_changed") as write, \
-                mock.patch.object(sys, "argv", ["build.py", "--strict"]):
+                mock.patch.object(sys, "argv", ["build.py", "--strict"]), \
+                redirect_stdout(io.StringIO()) as out:
             self.assertEqual(build.main(), 1)
+        self.assertIn("::warning::", out.getvalue())
         write.assert_not_called()
 
 
