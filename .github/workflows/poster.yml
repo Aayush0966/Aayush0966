@@ -2,8 +2,9 @@ name: Poster sections
 
 on:
   schedule:
-    # Every 6 hours -- keep the poster's numbers fresh.
-    - cron: "0 */6 * * *"
+    # Every 6 hours -- keep projects, ship log and numbers fresh. Not on the
+    # hour: GitHub delays or drops scheduled runs at busy times like :00.
+    - cron: "23 */6 * * *"
   push:
     branches: [main]
     paths-ignore:
@@ -41,13 +42,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 poster/build.py
-      - name: Commit poster SVGs if they changed
+      - name: Commit the poster if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add poster/*.svg
+          git add poster/*.svg README.md
           git diff --cached --quiet || git commit -m "Update poster sections"
           # The pet workflow may have pushed in the meantime; rebase onto
-          # main (we only touch poster/*.svg, so this is always clean).
+          # main (the pet workflow only touches pet.svg, so this is always clean).
           git pull --rebase
           git push

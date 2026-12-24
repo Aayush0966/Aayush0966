@@ -1,0 +1,27 @@
+name: Poster check
+
+on:
+  pull_request:
+    paths:
+      - "poster/**"
+      - "pet.py"
+      - "README.md"
+      - ".github/workflows/poster*.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test
+        run: python3 -m unittest discover -s poster
+      - name: Build from live data (nothing is committed)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 poster/build.py --strict
