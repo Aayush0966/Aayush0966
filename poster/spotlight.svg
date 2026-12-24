@@ -196,12 +196,12 @@
     <rect x="924.6" y="199.6" width="15.4" height="15.4" fill="#14202e"/>
     <rect x="940.0" y="199.6" width="15.4" height="15.4" fill="#14202e"/>
   </g>
-  <text x="940" y="285" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#F5EFE0">PIP — LEVEL 14</text>
+  <text x="940" y="285" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#F5EFE0">PIP — LEVEL 15</text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="17" font-style="italic" fill="#CFE0D2" text-anchor="middle">
     <text x="940" y="315">“Pip says: commits are food. 31 days in a</text>
     <text x="940" y="339">row — keep them coming.”</text>
   </g>
   <rect x="800" y="355" width="280" height="10" fill="#2C4638"/>
-  <rect x="800" y="355" width="232" height="10" fill="#3EC6B0"/>
-  <text x="940" y="385" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="1" fill="#9AB0A0">1383 XP · MOOD: HAPPY · EVOLVED STAGE</text>
+  <rect x="800" y="355" width="70" height="10" fill="#3EC6B0"/>
+  <text x="940" y="385" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="1" fill="#9AB0A0">1425 XP · MOOD: HAPPY · EVOLVED STAGE</text>
 </svg>

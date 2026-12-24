@@ -3,15 +3,15 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
-    <text x="80" y="97">Muse Client — v0.2.26</text>
-    <text x="440" y="97">Wave — v1.0.8</text>
+    <text x="80" y="97">Streetahari</text>
+    <text x="440" y="97">CafeOS</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Overhaul WebRTC audio pipeline with</text>
-    <text x="80" y="149">zero-drift 48kHz path and adaptive DTX…</text>
-    <text x="440" y="125">Round inbox rows and fix sticker pinching</text>
-    <text x="440" y="149">and recording zoom gestures</text>
+    <text x="80" y="125">Take the high-pitched beeps out of the city&#x27;s</text>
+    <text x="80" y="149">sound</text>
+    <text x="440" y="125">CafeOS · Invite-only setup, Kiln demo, and</text>
+    <text x="440" y="149">wallet payments</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>
     <text x="800" y="149">web or mobile build.</text>
   </g>
