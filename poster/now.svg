@@ -3,7 +3,7 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
-    <text x="80" y="97">Muse Client — v0.2.25</text>
+    <text x="80" y="97">Muse Client — v0.2.26</text>
     <text x="440" y="97">Wave — v1.0.8</text>
     <text x="800" y="97">Open for work</text>
   </g>
