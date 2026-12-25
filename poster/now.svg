@@ -4,14 +4,14 @@
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
     <text x="80" y="97">Streetahari</text>
-    <text x="440" y="97">CafeOS</text>
+    <text x="440" y="97">Muse Client — v0.2.30</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Accept apogee-theta-dusky.vercel.app as an</text>
-    <text x="80" y="149">Orbit parent</text>
-    <text x="440" y="125">CafeOS · Invite-only setup, Kiln demo, and</text>
-    <text x="440" y="149">wallet payments</text>
+    <text x="80" y="125">Stage the embedded city load and return to</text>
+    <text x="80" y="149">Orbit on zoom out</text>
+    <text x="440" y="125">Add voice waveform UI and fix mic startup,</text>
+    <text x="440" y="149">approve-all, and rule re-sends</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>
     <text x="800" y="149">web or mobile build.</text>
   </g>
