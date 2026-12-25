@@ -3,7 +3,7 @@
 <div align="center">
 <img align="top" src="poster/hero.svg" alt="Aayush Budhathoki — Built in the Foothills. Creative Developer &amp; Backend Engineer, Itahari, Nepal." width="100%"/>
 <a href="https://blissfulhimalayas.com"><img align="top" src="poster/spotlight.svg" alt="Spotlight: Blissful Himalayas — a travel platform for the Himalayas, live now. Mascot: Pip the repo pet, Level 15." width="100%"/></a>
-<img align="top" src="poster/now.svg" alt="Now: Streetahari: Take the high-pitched beeps out of the city&#x27;s sound; CafeOS: CafeOS · Invite-only setup, Kiln demo, and wallet payments; open for freelance and remote work." width="100%"/>
+<img align="top" src="poster/now.svg" alt="Now: Streetahari: Accept apogee-theta-dusky.vercel.app as an Orbit parent; CafeOS: CafeOS · Invite-only setup, Kiln demo, and wallet payments; open for freelance and remote work." width="100%"/>
 <img align="top" src="poster/projects.svg" alt="Projects, most recently active first." width="100%"/>
 <a href="https://streetahari.lowkeybuilds.dev"><img align="top" src="poster/project-1.svg" alt="Streetahari: Interactive street-level map experience of Itahari" width="50%"/></a><a href="https://cafeos-xi.vercel.app"><img align="top" src="poster/project-2.svg" alt="CafeOS: Multi-tenant cafe and restaurant management SaaS" width="50%"/></a>
 <a href="https://github.com/Aayush0966/muse-client"><img align="top" src="poster/project-3.svg" alt="Muse Client: Minimal two-Muse desktop client (Tauri v2 + React) — multi-account Muse with per-account isolation" width="50%"/></a><a href="https://wave.lowkeybuilds.dev"><img align="top" src="poster/project-4.svg" alt="Wave: Wave chat app — messaging with media, voice notes and calls" width="50%"/></a>
