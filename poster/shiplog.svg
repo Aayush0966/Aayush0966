@@ -4,28 +4,28 @@
   <text x="80" y="40" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="4" fill="#F2A541">SHIP LOG</text>
   <text x="1120" y="40" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="2" fill="#9AB0A0">LATEST FIRST</text>
   <text x="80" y="90" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">26 DEC 2026</text>
-    <text x="210" y="90" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Streetahari</text>
-    <text x="210" y="117" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Stage the embedded city load and return to Orbit on zoom out</text>
+    <text x="210" y="90" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Muse Client v0.2.31</text>
+    <text x="210" y="117" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Stop chat rule injections/nudges, fix turn folding, and add Ctrl+W and Alt+1..9 shortcuts</text>
     <rect x="1005" y="68" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="89" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
+    <text x="1062" y="89" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
     <line x1="80" y1="135" x2="1120" y2="135" stroke="#2C4638" stroke-width="1"/>
-    <text x="80" y="165" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">25 DEC 2026</text>
-    <text x="210" y="165" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Muse Client v0.2.30</text>
-    <text x="210" y="192" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Add voice waveform UI and fix mic startup, approve-all, and rule re-sends</text>
+    <text x="80" y="165" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">26 DEC 2026</text>
+    <text x="210" y="165" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">CafeOS</text>
+    <text x="210" y="192" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Finish the remaining demo and owner gaps</text>
     <rect x="1005" y="143" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="164" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
+    <text x="1062" y="164" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
     <line x1="80" y1="210" x2="1120" y2="210" stroke="#2C4638" stroke-width="1"/>
-    <text x="80" y="240" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">25 DEC 2026</text>
-    <text x="210" y="240" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Wave v1.0.9</text>
-    <text x="210" y="267" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Add Open Together and Our Widget to one-to-one chats</text>
+    <text x="80" y="240" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">26 DEC 2026</text>
+    <text x="210" y="240" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Streetahari</text>
+    <text x="210" y="267" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Stage the embedded city load and return to Orbit on zoom out</text>
     <rect x="1005" y="218" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="239" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
+    <text x="1062" y="239" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
     <line x1="80" y1="285" x2="1120" y2="285" stroke="#2C4638" stroke-width="1"/>
     <text x="80" y="315" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">25 DEC 2026</text>
-    <text x="210" y="315" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">CafeOS</text>
-    <text x="210" y="342" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">CafeOS · Invite-only setup, Kiln demo, and wallet payments</text>
+    <text x="210" y="315" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Wave v1.0.9</text>
+    <text x="210" y="342" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#9AB0A0">Add Open Together and Our Widget to one-to-one chats</text>
     <rect x="1005" y="293" width="115" height="30" fill="none" stroke="#F2A541" stroke-width="1.5"/>
-    <text x="1062" y="314" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">UPDATE</text>
+    <text x="1062" y="314" text-anchor="middle" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1" fill="#F2A541">RELEASE</text>
     <line x1="80" y1="360" x2="1120" y2="360" stroke="#2C4638" stroke-width="1"/>
     <text x="80" y="390" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" fill="#F2A541">23 DEC 2026</text>
     <text x="210" y="390" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">Kharcha v0.1.16</text>

@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150">
   <rect width="600" height="150" fill="#15211c"/>
   <rect x="10" y="1" width="510" height="130" fill="none" stroke="#2C4638" stroke-width="1.5"/>
-  <text x="30" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">Lowkey Builds</text>
-  <text x="500" y="34" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">HTML</text>
+  <text x="30" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">Kharcha</text>
+  <text x="500" y="34" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">TYPESCRIPT</text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="30" y="64">Party games hub — pick a game and play with friends</text>
+    <text x="30" y="64">Nepal-first, privacy-first Android expense tracker. Offline only,</text>
+    <text x="30" y="86">encrypted on device, on-device SMS parser.</text>
   </g>
-  <text x="30" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">games.lowkeybuilds.dev →</text>
-  <text x="500" y="115" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">22 DEC</text>
+  <text x="30" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">github.com/Aayush0966/kharcha →</text>
+  <text x="500" y="115" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">23 DEC</text>
 </svg>
