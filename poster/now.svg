@@ -3,14 +3,14 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
-    <text x="80" y="97">Lowkey Builds</text>
-    <text x="440" y="97">Muse Client — v0.2.31</text>
+    <text x="80" y="97">Streetahari</text>
+    <text x="440" y="97">Muse Client — v0.2.32</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Add Keystroke to Apps and tools</text>
-    <text x="440" y="125">Stop chat rule injections/nudges, fix turn</text>
-    <text x="440" y="149">folding, and add Ctrl+W and Alt+1..9…</text>
+    <text x="80" y="125">Give the city a soft, real soundscape</text>
+    <text x="440" y="125">Add local Ollama voice word cleanup with</text>
+    <text x="440" y="149">one-click model download</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>
     <text x="800" y="149">web or mobile build.</text>
   </g>

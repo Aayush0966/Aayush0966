@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150">
   <rect width="600" height="150" fill="#15211c"/>
   <rect x="80" y="1" width="510" height="130" fill="none" stroke="#2C4638" stroke-width="1.5"/>
-  <text x="100" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">Lowkey Builds</text>
-  <text x="570" y="34" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">HTML</text>
+  <text x="100" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">Streetahari</text>
+  <text x="570" y="34" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">TYPESCRIPT</text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="100" y="64">Party games hub — pick a game and play with friends</text>
+    <text x="100" y="64">Interactive street-level map experience of Itahari</text>
   </g>
-  <text x="100" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">games.lowkeybuilds.dev →</text>
+  <text x="100" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">streetahari.lowkeybuilds.dev →</text>
   <text x="570" y="115" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">26 DEC</text>
 </svg>
