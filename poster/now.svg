@@ -3,14 +3,15 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
-    <text x="80" y="97">Muse Client — v0.2.38</text>
-    <text x="440" y="97">Streetahari</text>
+    <text x="80" y="97">Bridge</text>
+    <text x="440" y="97">NovaAssist</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Require exact desktop recipient match</text>
-    <text x="440" y="125">Replace the location plate and movement</text>
-    <text x="440" y="149">dock with a compact top-right toolbar</text>
+    <text x="80" y="125">Accept CGNAT addresses on Wi-Fi so</text>
+    <text x="80" y="149">Bridge works without Tailscale</text>
+    <text x="440" y="125">Tasks and Reminders: rebuild Tasks screen,</text>
+    <text x="440" y="149">add Reminders screen with SQLite storage</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>
     <text x="800" y="149">web or mobile build.</text>
   </g>
