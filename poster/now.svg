@@ -4,13 +4,14 @@
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
     <text x="80" y="97">Bridge</text>
-    <text x="440" y="97">Muse Client — v0.2.41</text>
+    <text x="440" y="97">Kharcha — v0.1.17</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Give the Sambat calendar a little more width</text>
-    <text x="440" y="125">Redesign Muse with Riviera, per-task activity</text>
-    <text x="440" y="149">and restored chat tabs</text>
+    <text x="80" y="125">Keep only the Bridge panel actions that earn</text>
+    <text x="80" y="149">their place</text>
+    <text x="440" y="125">Fix Khalti bank deposits and let users switch</text>
+    <text x="440" y="149">a payment between income and expense</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>
     <text x="800" y="149">web or mobile build.</text>
   </g>
