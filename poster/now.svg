@@ -3,13 +3,13 @@
   <line x1="80" y1="0" x2="1120" y2="0" stroke="#2C4638" stroke-width="1"/>
   <text x="80" y="60" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#F5EFE0">NOW <tspan fill="#E8401F">/</tspan></text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#F5EFE0">
-    <text x="80" y="97">Muse Client — v0.2.45</text>
+    <text x="80" y="97">Muse Client — v0.2.47</text>
     <text x="440" y="97">Bridge</text>
     <text x="800" y="97">Open for work</text>
   </g>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="80" y="125">Fix AppImage GStreamer/pill isolation, add</text>
-    <text x="80" y="149">reliable Ctrl+Z undo in message boxes…</text>
+    <text x="80" y="125">Fix Linux AppImage packaging and make</text>
+    <text x="80" y="149">chat faster and roomier</text>
     <text x="440" y="125">Keep only the Bridge panel actions that earn</text>
     <text x="440" y="149">their place</text>
     <text x="800" y="125">Freelance &amp; remote — taking on the next</text>

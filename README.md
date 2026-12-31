@@ -3,13 +3,13 @@
 <div align="center">
 <img align="top" src="poster/hero.svg" alt="Aayush Budhathoki — Built in the Foothills. Creative Developer &amp; Backend Engineer, Itahari, Nepal." width="100%"/>
 <a href="https://blissfulhimalayas.com"><img align="top" src="poster/spotlight.svg" alt="Spotlight: Blissful Himalayas — a travel platform for the Himalayas, live now. Mascot: Pip the repo pet, Level 15." width="100%"/></a>
-<img align="top" src="poster/now.svg" alt="Now: Muse Client — v0.2.45: Fix AppImage GStreamer/pill isolation, add reliable Ctrl+Z undo in message boxes, and update README; Bridge: Keep only the Bridge panel actions that earn their place; open for freelance and remote work." width="100%"/>
+<img align="top" src="poster/now.svg" alt="Now: Muse Client — v0.2.47: Fix Linux AppImage packaging and make chat faster and roomier; Bridge: Keep only the Bridge panel actions that earn their place; open for freelance and remote work." width="100%"/>
 <img align="top" src="poster/projects.svg" alt="Projects, most recently active first." width="100%"/>
 <a href="https://github.com/Aayush0966/muse-client"><img align="top" src="poster/project-1.svg" alt="Muse Client: Minimal two-Muse desktop client (Tauri v2 + React) — multi-account Muse with per-account isolation" width="50%"/></a><a href="https://bridge.lowkeybuilds.dev"><img align="top" src="poster/project-2.svg" alt="Bridge: Wireless file sharing, media controls and device handoff between Android and CachyOS with Hyprland." width="50%"/></a>
 <a href="https://github.com/Aayush0966/kharcha"><img align="top" src="poster/project-3.svg" alt="Kharcha: Nepal-first, privacy-first Android expense tracker. Offline only, encrypted on device, on-device SMS parser." width="50%"/></a><a href="https://sambat.lowkeybuilds.dev"><img align="top" src="poster/project-4.svg" alt="Sambat: An immersive, free Nepali calendar: how Bikram Sambat works, every festival explained, and your own personal calendar. No ads, no bloat." width="50%"/></a>
 <a href="https://let-me-out.lowkeybuilds.dev/"><img align="top" src="poster/project-5.svg" alt="let-me-out: A browser puzzle game: fourteen levels, each solved with something the browser itself does." width="50%"/></a><a href="https://cafeos-xi.vercel.app"><img align="top" src="poster/project-6.svg" alt="CafeOS: Multi-tenant cafe and restaurant management SaaS" width="50%"/></a>
-<img align="top" src="poster/shiplog.svg" alt="Ship log: Muse Client v0.2.45 (31 DEC 2026); Kharcha v0.1.17 (29 DEC 2026); Sambat (28 DEC 2026); let-me-out (28 DEC 2026); Bridge (27 DEC 2026)." width="100%"/>
-<img align="top" src="poster/streak.svg" alt="31-day streak. 34 public repos, 76 releases in the last 30 days, Pip keeper Level 15, freelancing since 2024." width="100%"/>
+<img align="top" src="poster/shiplog.svg" alt="Ship log: Muse Client v0.2.47 (31 DEC 2026); Kharcha v0.1.17 (29 DEC 2026); Sambat (28 DEC 2026); let-me-out (28 DEC 2026); Bridge (27 DEC 2026)." width="100%"/>
+<img align="top" src="poster/streak.svg" alt="31-day streak. 34 public repos, 77 releases in the last 30 days, Pip keeper Level 15, freelancing since 2024." width="100%"/>
 <img align="top" src="poster/footer.svg" alt="A Lowkey production — starring Blissful Himalayas, with Pip the repo pet." width="100%"/>
 </div>
 <!-- poster:end -->
