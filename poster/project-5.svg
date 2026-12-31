@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150">
   <rect width="600" height="150" fill="#15211c"/>
   <rect x="80" y="1" width="510" height="130" fill="none" stroke="#2C4638" stroke-width="1.5"/>
-  <text x="100" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">Sambat</text>
+  <text x="100" y="36" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F5EFE0">let-me-out</text>
   <text x="570" y="34" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">JAVASCRIPT</text>
   <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-size="16" fill="#CFE0D2">
-    <text x="100" y="64">An immersive, free Nepali calendar: how Bikram Sambat works,</text>
-    <text x="100" y="86">every festival explained, and your own personal calendar. No…</text>
+    <text x="100" y="64">A browser puzzle game: fourteen levels, each solved with</text>
+    <text x="100" y="86">something the browser itself does.</text>
   </g>
-  <text x="100" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">sambat.lowkeybuilds.dev →</text>
-  <text x="570" y="115" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">29 DEC</text>
+  <text x="100" y="115" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#F2A541">let-me-out.lowkeybuilds.dev →</text>
+  <text x="570" y="115" text-anchor="end" font-family="'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB0A0">28 DEC</text>
 </svg>
