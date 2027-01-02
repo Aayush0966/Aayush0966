@@ -9,7 +9,7 @@
 <a href="https://github.com/Aayush0966/kharcha"><img align="top" src="poster/project-3.svg" alt="Kharcha: Nepal-first, privacy-first Android expense tracker. Offline only, encrypted on device, on-device SMS parser." width="50%"/></a><a href="https://sambat.lowkeybuilds.dev"><img align="top" src="poster/project-4.svg" alt="Sambat: An immersive, free Nepali calendar: how Bikram Sambat works, every festival explained, and your own personal calendar. No ads, no bloat." width="50%"/></a>
 <a href="https://let-me-out.lowkeybuilds.dev/"><img align="top" src="poster/project-5.svg" alt="let-me-out: A browser puzzle game: fourteen levels, each solved with something the browser itself does." width="50%"/></a><a href="https://cafeos-xi.vercel.app"><img align="top" src="poster/project-6.svg" alt="CafeOS: Multi-tenant cafe and restaurant management SaaS" width="50%"/></a>
 <img align="top" src="poster/shiplog.svg" alt="Ship log: Muse Client v0.2.47 (31 DEC 2026); Kharcha v0.1.17 (29 DEC 2026); Sambat (28 DEC 2026); let-me-out (28 DEC 2026); Bridge (27 DEC 2026)." width="100%"/>
-<img align="top" src="poster/streak.svg" alt="31-day streak. 34 public repos, 77 releases in the last 30 days, Pip keeper Level 15, freelancing since 2024." width="100%"/>
+<img align="top" src="poster/streak.svg" alt="31-day streak. 34 public repos, 76 releases in the last 30 days, Pip keeper Level 15, freelancing since 2024." width="100%"/>
 <img align="top" src="poster/footer.svg" alt="A Lowkey production — starring Blissful Himalayas, with Pip the repo pet." width="100%"/>
 </div>
 <!-- poster:end -->
